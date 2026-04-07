@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Track Case</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+  <a href="index.html">Dashboard</a>
+  <a href="file.html">File Dispute</a>
+  <a href="track.html">Track Case</a>
+  <a href="officer.html">Officer Panel</a>
+</div>
+
+<div class="container">
+  <h2>Track Case</h2>
+
+  <input placeholder="Enter Case ID">
+  <button onclick="checkStatus()">Check Status</button>
+
+  <div id="statusBox" class="card" style="display:none; margin-top:20px;">
+    <p><b>Status:</b> Under Review</p>
+    <p><b>Last Update:</b> Verification in progress</p>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
